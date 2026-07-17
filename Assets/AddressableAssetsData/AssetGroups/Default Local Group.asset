@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Default Local Group
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Default Local Group
+  m_GUID: f5801a2ecf2560e4e8bab9160dcfff69
+  m_SerializeEntries:
+  - m_GUID: 35b9c858c8f1b9f43b9582bdbb28c397
+    m_Address: Assets/ArtAssets/3d model/Moving_Castle.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a4e1f70481f758f488fbb5cb10991842
+    m_Address: Assets/ArtAssets/3d model/Moving_Castle.fbx
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Mode
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f5d6d8ad84ea07e46b865a32b167f3a9
+    m_Address: Assets/Prefabs/LOD/LOD.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: fe123e97c852bdd4094fc91ebaffd487, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: a5868a26f563fe14392f187a630dd927, type: 2}
+    - {fileID: 11400000, guid: ed3f9eef5cf9e2f48aa4226554e3777d, type: 2}

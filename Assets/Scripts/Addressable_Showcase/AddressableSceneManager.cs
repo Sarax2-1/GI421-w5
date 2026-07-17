@@ -31,7 +31,8 @@ namespace BU.Workshop
             if (handle.Status == AsyncOperationStatus.Succeeded)
             {
                 GameObject playerPrefab = handle.Result;
-                Instantiate(playerPrefab, Vector3.zero, Quaternion.identity);
+                Instantiate(playerPrefab, Vector3.down, Quaternion.identity);
+
 
                 Debug.Log("Player prefab loaded and instantiated successfully.");
             }
